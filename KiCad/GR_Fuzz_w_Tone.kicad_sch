@@ -2627,12 +2627,6 @@
 		(uuid "fd140c90-670e-4d86-811c-a5f393c993ae")
 	)
 	(junction
-		(at 120.65 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00dad7e4-cb24-4bd1-a987-7f834a762fd5")
-	)
-	(junction
 		(at 97.79 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2655,12 +2649,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "20bf3cd3-5108-4c65-bdd2-4b7aa8c4a30f")
-	)
-	(junction
-		(at 99.06 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "56ef8c5e-8a33-42e3-baf3-d5f96362e571")
 	)
 	(junction
 		(at 120.65 36.83)
@@ -2710,7 +2698,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 77.47) (xy 120.65 71.12)
+			(xy 120.65 67.31) (xy 120.65 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2930,16 +2918,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 71.12) (xy 120.65 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48574346-10fa-4e88-9601-889f7e91de84")
-	)
-	(wire
-		(pts
 			(xy 165.1 54.61) (xy 185.42 54.61)
 		)
 		(stroke
@@ -3090,7 +3068,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 77.47) (xy 83.82 77.47)
+			(xy 83.82 77.47) (xy 104.14 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3300,16 +3278,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 71.12) (xy 99.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9479918b-22d4-4e41-b219-b6fab2938729")
-	)
-	(wire
-		(pts
 			(xy 116.84 49.53) (xy 115.57 49.53)
 		)
 		(stroke
@@ -3367,16 +3335,6 @@
 			(type default)
 		)
 		(uuid "9b115573-1b45-486a-bbfd-c7856594b2e9")
-	)
-	(wire
-		(pts
-			(xy 104.14 71.12) (xy 99.06 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f887ca2-072f-4842-9b0c-1142c7195ebf")
 	)
 	(wire
 		(pts
@@ -3507,26 +3465,6 @@
 			(type default)
 		)
 		(uuid "ca4c0d74-b719-467e-a60f-6b30de20811f")
-	)
-	(wire
-		(pts
-			(xy 104.14 77.47) (xy 99.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce6c3561-2c02-4208-b3d6-b6e5da5cf597")
-	)
-	(wire
-		(pts
-			(xy 120.65 71.12) (xy 120.65 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf957379-de98-41e5-b736-ea5d35e1e908")
 	)
 	(wire
 		(pts
@@ -5703,74 +5641,6 @@
 			(project ""
 				(path "/f03204c2-bfa5-48af-b6a9-86c929bb35ea"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 106.68 71.12 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000061fb3aa3")
-		(property "Reference" "C5"
-			(at 102.87 69.85 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470pF"
-			(at 109.22 69.85 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm"
-			(at 106.68 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 106.68 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 106.68 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab314f28-ea6f-4a72-899b-b402dd362f76")
-		)
-		(pin "2"
-			(uuid "da60fc28-eed0-4f2e-a80d-8a755156d412")
-		)
-		(instances
-			(project ""
-				(path "/f03204c2-bfa5-48af-b6a9-86c929bb35ea"
-					(reference "C5")
 					(unit 1)
 				)
 			)
